@@ -1,0 +1,1 @@
+"""swadow backend — флагманский white-label движок. Разработчик: siqre."""
